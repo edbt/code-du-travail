@@ -1,0 +1,53 @@
+{
+  "mission": "cross-check",
+  "unit": "inter-128c03b2b3b6cd2b106663f266e58f23df2a42e306e4a6a6c3414ae8849a5f49",
+  "conclusion": "garder-distinct",
+  "text": "Rédaction commune testée : « La contre-valeur des titres-restaurant perdus ou périmés revient à l'émetteur. Lorsque l'émetteur tient le compte spécial de l'article L. 3262-2, cette contre-valeur lui est versée par l'établissement bancaire qui tient ce compte ; l'employeur émettant ses titres au profit de ses salariés, dispensé de ce compte, la conserve de plein droit. Après un prélèvement destiné à couvrir forfaitairement les frais de répartition et les frais d'expert-comptable, l'émetteur affecte le solde conformément à l'article R. 3262-14. » Motifs du rejet : 1) cette fusion ferait redescendre au rang réglementaire la règle législative de L. 3262-2 (dispense de compte pour l'employeur émetteur) en l'intégrant dans une section réglementaire, ce qui changerait le rang de la disposition ; 2) elle crée une fausse prémèse commune : le versement par un établissement bancaire n'existe matériellement que pour l'émetteur qui tient le compte spécial, c'est-à-dire en pratique l'émetteur spécialisé du 2° de L. 3262-1 ; pour l'employeur émetteur du 1°, la contre-valeur n'est pas « versée » : elle n'a jamais quitté sa trésorerie ; 3) le prélèvement forfaitaire de R. 3262-13 et la distinction des deux catégories d'émetteurs en R. 3262-14 conservent des portées distinctes (frais de gestion pour le premier, affectation du solde au CSE ou au budget des activités sociales et culturelles pour le second). Les articles articulent des mécanismes complémentaires et restent distincts ; la réponse à la question tient dans l'articulation, non dans une fusion.",
+  "sources": [
+    {
+      "article_id": "LEGIARTI000018533502",
+      "analysis": "R. 3262-13 (lot-000028699416) : en application de L. 3262-5, la contre-valeur des titres perdus ou périmés est versée à l'émetteur par l'établissement bancaire qui tient son compte de titres-restaurant ; l'émetteur peut opérer sur cette somme un prélèvement (taux maximal fixé par arrêté du ministre chargé de l'économie et des finances) couvrant forfaitairement les frais de répartition de R. 3262-14 et les frais d'expert-comptable de R. 3262-33. Portée : le mécanisme du versement bancaire suppose l'existence du compte spécial ouvert en vertu de L. 3262-2. Or ce compte n'est ouvert que par les émetteurs non dispensés (en pratique l'émetteur spécialisé du 2° de L. 3262-1). Pour l'employeur émetteur du 1°, dispensé par le deuxième alinéa de L. 3262-2, il n'existe aucun compte de titres-restaurant : la contre-valeur des titres périmés ne lui est versée par personne, elle demeure dans sa trésorerie, où il a directement encaissé la valeur des titres mis en circulation. R. 3262-13 ne lui reste applicable que pour l'assiette et le prélèvement : la somme « versée à l'émetteur » s'analyse, pour lui, en une rétention de plein droit de la contre-valeur des titres non utilisés."
+    },
+    {
+      "article_id": "LEGIARTI000036483134",
+      "analysis": "R. 3262-14 (lot-000028699416) : articulation avec la règle précédente. Premier alinéa : lorsque l'émetteur est l'employeur du 1° de L. 3262-1, il verse le solde disponible après le prélèvement de R. 3262-13 au comité social et économique s'il en existe un ou, à défaut, l'affecte dans un délai de six mois au budget des activités sociales et culturelles de son entreprise. Deuxième alinéa : pour l'émetteur spécialisé du 2°, répartition du même solde entre les CSE des entreprises acheteuses ou, à défaut, entre ces entreprises, à due proportion des achats de la période d'émission des titres perdus ou périmés. Troisième alinéa : en l'absence de CSE, chaque entreprise utilise le solde lui revenant conformément au premier alinéa. L'alinéa premier ne présuppose aucun versement bancaire : il prend le solde « disponible » chez l'émetteur, quelle qu'en soit l'origine. Pour l'employeur émetteur, ce solde est celui des contre-valeurs périmées qu'il a retenues, diminué du prélèvement forfaitaire de R. 3262-13, et il en dispose dans le délai de six mois vers le CSE ou, à défaut, le budget ASC."
+    },
+    {
+      "article_id": "LEGIARTI000038610160",
+      "analysis": "L. 3262-2 (lot-000035652827) : l'émetteur de titres-restaurant ouvre un compte bancaire ou postal sur lequel sont uniquement versés les fonds perçus en contrepartie de la cession des titres ; le montant des versements est égal à la valeur libératoire des titres mis en circulation ; les fonds d'autres sources (notamment commissions) ne peuvent y être versés. Exception : cette règle n'est pas applicable à l'employeur émettant ses titres au profit des salariés (deuxième alinéa). C'est cette dispense qui crée la question posée : sans compte spécial, l'employeur émetteur ne peut recevoir le versement prévu par R. 3262-13, qui est ensuite censé l'alimenter pour appliquer R. 3262-14. En vigueur depuis le 1er janvier 2020 (note de bas de page, loi n° 2019-486 du 22 mai 2019, art. 11 XIV). La réponse est que la dispense n'entraîne aucune lacune : la contre-valeur des titres périmés n'est jamais passée hors de sa trésorerie, donc l'employeur émetteur « reçoit » cette contre-valeur par simple rétention, sans l'intermédiaire bancaire prévu pour les émetteurs tenant le compte."
+    }
+  ],
+  "cases": [
+    {
+      "kind": "nominal",
+      "article_ids": [
+        "LEGIARTI000018533502",
+        "LEGIARTI000036483134",
+        "LEGIARTI000038610160"
+      ],
+      "facts": "Une entreprise de 80 salariés, dotée d'un CSE, émet elle-même ses titres-restaurant au profit de ses salariés (1° de L. 3262-1) et n'a ouvert aucun compte spécial en application de L. 3262-2. Le 31 décembre, 2 000 titres émis en cours d'année n'ont pas été utilisés et sont périmés.",
+      "source_outcome": "L'employeur n'a pas de compte de titres-restaurant : aucun établissement bancaire ne lui verse la contre-valeur des titres périmés, le mécanisme de versement de R. 3262-13 (LEGIARTI000018533502) est matériellement inopérant. La contre-valeur demeure dans la trésorerie de l'employeur, où il a encaissé la valeur des titres mis en circulation. Le prélèvement forfaitaire de R. 3262-13 s'applique à cette somme ; sur le solde, l'employeur applique le premier alinéa de R. 3262-14 (LEGIARTI000036483134) : il verse le solde au CSE existant.",
+      "draft_outcome": "La rédaction commune testée donne le même résultat : la contre-valeur « revient à l'émetteur » ; l'employeur dispensé de compte « la conserve de plein droit » ; après prélèvement, il affecte le solde conformément à R. 3262-14, donc au CSE. Le cas ne distingue pas les deux formulations, mais montre que la fusion n'apporte rien de plus que l'articulation actuelle, tout en changeant le rang de la règle législative de L. 3262-2 (LEGIARTI000038610160)."
+    },
+    {
+      "kind": "exception",
+      "article_ids": [
+        "LEGIARTI000018533502",
+        "LEGIARTI000036483134"
+      ],
+      "facts": "Un émetteur spécialisé du 2° de L. 3262-1 a vendu des titres à deux entreprises ; conformément à L. 3262-2, il a ouvert le compte bancaire spécial où sont versés les fonds perçus en contrepartie de la cession. Des titres de l'une des entreprises périment.",
+      "source_outcome": "Ici le compte spécial existe : l'établissement bancaire qui le tient verse à l'émetteur spécialisé la contre-valeur des titres périmés (R. 3262-13, LEGIARTI000018533502). Après prélèvement, l'émetteur ne conserve rien : il répartit le solde entre les CSE des entreprises acheteuses ou, à défaut, entre ces entreprises, à due proportion des achats de la période d'émission (deuxième alinéa de R. 3262-14, LEGIARTI000036483134).",
+      "draft_outcome": "La rédaction commune testée conduit au même résultat mais révèle son défaut : elle commence par faire « revenir » la contre-valeur à l'émetteur et ne sépare pas le versement bancaire (qui n'existe que dans ce cas) de l'affectation du solde (qui suit des règles différentes selon la catégorie d'émetteur). En fusionnant, elle masque que le versement bancaire est l'exception de fait et la rétention directe le cas de l'employeur émetteur : le contre-exemple justifie de garder les règles distinctes (garder-distinct)."
+    },
+    {
+      "kind": "exception",
+      "article_ids": [
+        "LEGIARTI000036483134",
+        "LEGIARTI000038610160"
+      ],
+      "facts": "Même employeur émetteur que le cas nominal, mais son entreprise n'a pas de CSE ; les titres périment le 1er mars.",
+      "source_outcome": "Faute de CSE, l'employeur émetteur affecte le solde disponible (après le prélèvement de R. 3262-13, LEGIARTI000018533502) au budget des activités sociales et culturelles de son entreprise dans un délai de six mois à compter de la péremption, soit au plus tard le 1er septembre (premier alinéa de R. 3262-14, LEGIARTI000036483134). La dispense de compte de L. 3262-2 (LEGIARTI000038610160) est sans incidence sur ce délai et cette affectation.",
+      "draft_outcome": "La rédaction commune testée aboutit au même résultat par simple renvoi à R. 3262-14 : aucun gain de lisibilité, et elle exigerait de dupliquer le délai de six mois ou de maintenir le renvoi. Là encore, l'articulation actuelle, gardée distincte, est équivalente."
+    }
+  ]
+}
